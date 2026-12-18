@@ -16,7 +16,7 @@ This website serves as the official worldbuilding archive and companion guide to
 
 
 
-###### **Explore the World**
+#### **Explore the World**
 
 * World history and mythology
 * The nine regions and their inhabitants
@@ -28,7 +28,7 @@ Each lorebook entry lists its trigger keywords, so you can see which words bring
 
 
 
-###### **Usage \& Permissions**
+#### **Usage \& Permissions**
 
 The lorebook is intended for personal and private use only. Please do not redistribute, reupload, fork or claim my original lore and written worldbuilding as your own.
 
